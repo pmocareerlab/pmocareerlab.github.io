@@ -235,3 +235,5 @@ PMO年収の構造をまとめると：
 - [SIer PMOからの「脱出ルート」4選：年収を上げる4つの進路を比較](/posts/sier-pmo-escape-routes/)
 - [PMOからコンサルへ転職する現実：年収・業務・難易度を徹底分析](/posts/pmo-to-consultant-reality/)
 - [SIer PMO向け転職エージェントおすすめ比較【2026年版】](/posts/pmo-transfer-agent-comparison/)
+- [PMO転職の年収交渉：提示額を上げる伝え方と限界](/posts/pmo-salary-negotiation/)
+- [PMOの副業は現実的か？できる仕事と始め方の現実](/posts/pmo-side-business/)

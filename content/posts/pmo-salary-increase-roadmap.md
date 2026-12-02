@@ -192,3 +192,4 @@ PMO年収を500万→800万円台に上げるルートは3つあります。
 - [PMO年収の実態：経験年数・企業規模・業界別に徹底解説](/posts/pmo-salary-reality/)
 - [フリーランスPMOの単価相場と案件獲得の全手順](/posts/freelance-pmo-unit-price/)
 - [PMOからコンサルへ転職する現実：年収・業務・難易度を徹底分析](/posts/pmo-to-consultant-reality/)
+- [PMO転職の年収交渉：提示額を上げる伝え方と限界](/posts/pmo-salary-negotiation/)

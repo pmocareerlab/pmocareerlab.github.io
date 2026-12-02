@@ -146,3 +146,5 @@ SIerからフリーランスPMOに転身した元同僚は、「独立した最�
 - [SIer PMOからの「脱出ルート」4選｜年収・難易度で比較](/posts/sier-pmo-escape-routes/)
 - [PMOを辞めたいと思ったとき、最初に確認すること](/posts/pmo-quit-checklist/)
 - [SIer PMOがきついと感じる6つの理由と出口](/posts/sier-pmo-tough-reasons/)
+- [PMOの副業は現実的か？できる仕事と始め方の現実](/posts/pmo-side-business/)
+- [フリーランスPMOの契約：準委任と請負の違い](/posts/freelance-pmo-contract-types/)

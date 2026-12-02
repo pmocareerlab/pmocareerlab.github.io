@@ -137,3 +137,5 @@ SIer PMOの年収は、経験5〜8年で「見えない天井」に当たるこ�
 - [PMOを辞めたいと思ったとき、最初に確認すること](/posts/pmo-quit-checklist/)
 - [SIer PMOからの「脱出ルート」4選](/posts/sier-pmo-escape-routes/)
 - [PMO転職エージェントおすすめ比較【2026年版】](/posts/pmo-transfer-agent-comparison/)
+- [SIer PMO 10年続けた先に何がある？3つの分岐点と現実](/posts/sier-pmo-10year-future/)
+- [PMOの退職引き止め対処法【辞められない人の共通点】](/posts/sier-pmo-quit-retention/)

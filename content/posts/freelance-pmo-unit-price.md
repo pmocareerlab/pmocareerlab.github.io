@@ -190,3 +190,4 @@ Lancers・CrowdWorks・レバテックフリーランスなどのマッチング
 - [フリーランスPMOの現実：SIer出身者が知っておくべきこと](/posts/freelance-pmo-reality/)
 - [PMO年収の実態：経験年数・企業規模・業界別に徹底解説](/posts/pmo-salary-reality/)
 - [SIer PMOからの「脱出ルート」4選：コンサル含む4進路を徹底比較](/posts/sier-pmo-escape-routes/)
+- [フリーランスPMOの契約：準委任と請負の違い](/posts/freelance-pmo-contract-types/)

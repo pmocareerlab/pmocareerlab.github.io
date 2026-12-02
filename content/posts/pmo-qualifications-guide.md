@@ -203,3 +203,4 @@ PMOにおすすめの資格を改めて整理します。
 - [PMO年収の実態：経験年数・企業規模・業界別に徹底解説](/posts/pmo-salary-reality/)
 - [PMOのAIスキル活用：生き残るためのスキルアップ戦略](/posts/pmo-ai-skills/)
 - [SIer PMOからの「脱出ルート」4選：コンサル含む4進路を徹底比較](/posts/sier-pmo-escape-routes/)
+- [PMOに英語は必要？転職で効く場面と学び方](/posts/pmo-english-necessity/)

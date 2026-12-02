@@ -2,6 +2,7 @@
 title: "プライバシーポリシー"
 date: 2026-04-25
 draft: false
+aliases: ["/privacy/"]
 description: "PMOキャリアラボのプライバシーポリシーです。個人情報の取り扱い、Cookie・アクセス解析・アフィリエイトプログラムについて説明しています。"
 ---
 

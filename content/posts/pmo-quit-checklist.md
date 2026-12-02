@@ -166,3 +166,4 @@ PMOを辞めたい理由は、大きく3つに分類できます。**パター�
 - [SIer PMOからの「脱出ルート」4選｜年収・難易度で比較](/posts/sier-pmo-escape-routes/)
 - [PMO年収の実態：経験年数・企業規模・業界別に徹底解説](/posts/pmo-salary-reality/)
 - [SIer PMO向け転職エージェントおすすめ比較【2026年版】](/posts/pmo-transfer-agent-comparison/)
+- [PMOの退職引き止め対処法【辞められない人の共通点】](/posts/sier-pmo-quit-retention/)

@@ -231,3 +231,4 @@ PMO経験を書くとき、最もよくある失敗が「業務内容の羅列�
 - [SIer PMOからの「脱出ルート」4選：コンサル含む4進路を徹底比較](/posts/sier-pmo-escape-routes/)
 - [SIer PMO向け転職エージェントおすすめ比較【2026年版】](/posts/pmo-transfer-agent-comparison/)
 - [PMO年収の実態：経験年数・企業規模・業界別に徹底解説](/posts/pmo-salary-reality/)
+- [コンサルのケース面接対策：PMO経験者の準備法](/posts/pmo-consultant-case-interview/)

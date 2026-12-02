@@ -219,3 +219,5 @@ PMO転職の面接で評価されるのは、**「何をしたか」ではなく
 - [PMOの職務経歴書の書き方｜マネジメント経験なしでも通る型](/posts/pmo-resume-writing/)
 - [SIer PMOからの「脱出ルート」4選：コンサル含む4進路を徹底比較](/posts/sier-pmo-escape-routes/)
 - [PMO転職エージェントへの登録が怖い方へ：体験談と正直なアドバイス](/posts/pmo-agent-anxiety/)
+- [コンサルのケース面接対策：PMO経験者の準備法](/posts/pmo-consultant-case-interview/)
+- [PMO転職後の最初の90日：立ち上がりで失敗しない型](/posts/pmo-first-90days/)

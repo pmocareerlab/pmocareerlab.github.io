@@ -271,3 +271,5 @@ SIer PMOが取れる4つの進路を比較しました。
 - [PMOからコンサルへ転職する現実：年収・業務・難易度を徹底分析](/posts/pmo-to-consultant-reality/)
 - [PMO年収の実態：経験年数・企業規模・業界別に徹底解説](/posts/pmo-salary-reality/)
 - [SIer PMO向け転職エージェントおすすめ比較【2026年版】](/posts/pmo-transfer-agent-comparison/)
+- [SIer PMO 10年続けた先に何がある？3つの分岐点と現実](/posts/sier-pmo-10year-future/)
+- [SIer PMOの転職を家族に反対されたときの進め方](/posts/sier-pmo-family-objection/)

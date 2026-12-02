@@ -165,3 +165,5 @@ AI時代にPMOが生き残るのは、AIに定型業務を任せた上で、人�
 - [フリーランスPMOはやめとけ？月収80万の手取り実態](/posts/freelance-pmo-reality/)
 - [PMOを辞めたいとき最初に確認すること【判断フロー】](/posts/pmo-quit-checklist/)
 - [AIに個人情報を入れるリスク｜経路別に整理する](/posts/ai-personal-data-risk/)
+- [PMOに英語は必要？転職で効く場面と学び方](/posts/pmo-english-necessity/)
+- [PMO資格おすすめ5選【PMP・P2M・情報処理】](/posts/pmo-qualifications-guide/)
