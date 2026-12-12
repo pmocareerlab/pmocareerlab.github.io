@@ -17,3 +17,6 @@ node_modules/
 # 運営ルールの正本。Publicリポジトリに出さず手元だけに置く（2026-12-03）
 CLAUDE.md
 claude-code-sync.md
+
+# 公開前の下書き置き場。確認が済むまでPublicリポジトリに出さない
+drafts/
