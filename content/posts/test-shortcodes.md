@@ -7,8 +7,6 @@ pickup: false
 summary: "ショートコード6種の動作確認用テスト記事です。"
 ---
 
-{{< pr-notice >}}
-
 この記事でわかること：
 
 {{< note type="info" title="この記事の目的" >}}

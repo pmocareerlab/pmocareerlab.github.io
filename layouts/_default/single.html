@@ -44,6 +44,12 @@
       </div>
     </header>
 
+    <!-- PR表記：ASPの計測リンクを含む記事（または front matter で pr: true）に自動で表示 -->
+    {{ $aspPattern := `(?i)href="[^"]*(a8\.net|accesstrade\.net|moshimo\.com|valuecommerce\.(com|ne\.jp)|afi-b\.com)` }}
+    {{ if or .Params.pr (findRE $aspPattern .Content 1) }}
+    <p class="article-pr-notice" role="note">【PR】本記事はプロモーション（アフィリエイト広告）を含みます。</p>
+    {{ end }}
+
     <!-- 目次 -->
     {{ if and (site.Params.article.showTableOfContents | default true) (in .TableOfContents "<ul") }}
     <div class="toc">

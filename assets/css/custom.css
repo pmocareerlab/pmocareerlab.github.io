@@ -1574,6 +1574,19 @@ nav.global-nav a:hover { text-decoration: none; color: var(--color-primary); }
   display: inline-block;
 }
 
+/* ========== PR表記（記事タイトル下・目次の前。single.html が自動で出す） ========== */
+.article-pr-notice {
+  font-size: 1rem;
+  line-height: 1.7;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: #FFFBEB;
+  border: 1px solid #FCD34D;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 0 0 24px;
+}
+
 /* ========== Mobile Sticky CTA ========== */
 .mobile-sticky-cta {
   display: none;
