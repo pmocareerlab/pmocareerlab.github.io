@@ -5,7 +5,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 21 * * *'  # 6:00 JST（記事は日曜 06:00 公開。GitHub の定期実行は数時間遅れることがある）
+    - cron: '0 0 * * *'   # 9:00 JST（予備）
 
 permissions:
   contents: read
